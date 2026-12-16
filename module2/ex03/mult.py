@@ -14,5 +14,6 @@ elif mult < 0:
     print(num1, "x", num2, "=", mult)
     print("The result is negative.")
 else:
+    print(num1, "x", num2, "=", mult)
     print("The result is positive and negative.")
 
