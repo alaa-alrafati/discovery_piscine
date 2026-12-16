@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+
+original_list = [2, 8, 9, 48, 8, 22, -12, 2]
+modified_list = []
+
+for x in original_list:
+    modified_list.append(x + 2)
+print("Original list:", original_list)
+print("New list:", modified_list)
