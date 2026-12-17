@@ -5,7 +5,7 @@ num = int(input())
 if num > 25:
     print("Error")
 else:
-    while num < 25:
+    while num <= 25:
         print("Inside the loop, my variable is", num)
         num += 1
 
