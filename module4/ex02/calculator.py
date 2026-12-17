@@ -5,7 +5,10 @@ num2 = int(input("Give me the second number: "))
 print("Thank you!")
 print(f"{num1} + {num2} = {num1 + num2}")
 print(f"{num1} - {num2} = {num1 - num2}")
-print(f"{num1} / {num2} = {num1 / num2:g}")
+if (num2 == 0):
+    print("Error: can't divied number on 0.")
+else:
+    print(f"{num1} / {num2} = {num1 / num2:g}")
 print(f"{num1} * {num2} = {num1 * num2}")
 
 
