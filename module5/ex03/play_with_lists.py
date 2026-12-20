@@ -6,5 +6,5 @@ modified_list = []
 for x in original_list:
     if x > 5:
         modified_list.append(x + 2)
-print("Original list:", original_list)
-print("New list:", set(modified_list))
+print(original_list)
+print(set(modified_list))
